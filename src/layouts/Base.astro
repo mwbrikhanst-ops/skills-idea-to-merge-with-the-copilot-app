@@ -67,6 +67,12 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
       header { margin-bottom: 1.5rem; }
       h1 { margin: 0 0 0.25rem; font-size: 1.75rem; font-family: var(--font-head); letter-spacing: -0.01em; }
       .tagline { margin: 0; color: var(--muted); }
+      main {
+        padding: 1.25rem;
+        border: 1px solid var(--border);
+        border-radius: calc(var(--radius) * 1.5);
+        background: color-mix(in srgb, currentColor 3%, transparent);
+      }
 
       form {
         display: flex;
@@ -99,6 +105,8 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
       }
       button:hover { filter: brightness(1.05); }
       .hint { margin: 0 0 1.5rem; font-size: 0.8rem; color: var(--muted); }
+      .status-message { margin: 0 0 1rem; font-size: 0.85rem; }
+      .status-message[data-error="true"] { color: #dc2626; }
 
       #list-header {
         display: flex;
